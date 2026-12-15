@@ -1,0 +1,8 @@
+{
+  "total_invoices_checked": 1500,
+  "exact_match_count": 1330,
+  "match_rate_pct": 88.67,
+  "missing_in_2b_count": 75,
+  "mismatch_count": 95,
+  "total_itc_at_risk_inr": 661604.97
+}
